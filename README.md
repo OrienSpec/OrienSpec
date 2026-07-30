@@ -1,15 +1,17 @@
 <p align="center">
-  <img src="./assets/cover-thompson.png" height="200" class="tib-load">
+  <img src="./assets/cover-thompson.png" height="200" alt="OrienSpec — Senior Full-Stack & AI Developer" class="tib-load">
   <hr>
 </p>
 <h2 align="center">Senior Full-Stack & AI Developer</h2>
 <p align="center">
-<a href="https://www.linkedin.com/" target="blank"><img align="center" src="./assets/linkedin.svg?tiboriginal" alt="aksia" height="30" width="40" class="tib-load"></a>
-<a href="https://www.facebook.com/" target="blank"><img align="center" src="./assets/facebook.svg?tiboriginal" alt="akash chowrasia" height="30" width="40" class="tib-load"></a>
-<a href="https://www.hackerrank.com/" target="blank"><img align="center" src="./assets/hackerrank.svg?tiboriginal" alt="@chowrasia_akash1" height="30" width="40" class="tib-load"></a>
-<a href="https://leetcode.com/" target="blank"><img align="center" src="./assets/leetcode.svg?tiboriginal" alt="akash_chowrasia" height="30" width="40" class="tib-load"></a>
-<a href="https://auth.geeksforgeeks.org/" target="blank"><img align="center" src="./assets/geeksforgeeks.svg?tiboriginal" alt="akash_chowrasia" height="30" width="40" class="tib-load"></a>
- <a href="mailto:"><img align="center" src="./assets/gmail.svg" height="30" width="40" class="tib-load"></a>
+<!-- TODO: replace each href below with your real profile URL (bare homepages give zero SEO value) -->
+<a href="https://www.linkedin.com/" target="blank"><img align="center" src="./assets/linkedin.svg?tiboriginal" alt="OrienSpec on LinkedIn" height="30" width="40" class="tib-load"></a>
+<a href="https://www.facebook.com/" target="blank"><img align="center" src="./assets/facebook.svg?tiboriginal" alt="OrienSpec on Facebook" height="30" width="40" class="tib-load"></a>
+<a href="https://www.hackerrank.com/" target="blank"><img align="center" src="./assets/hackerrank.svg?tiboriginal" alt="OrienSpec on HackerRank" height="30" width="40" class="tib-load"></a>
+<a href="https://leetcode.com/" target="blank"><img align="center" src="./assets/leetcode.svg?tiboriginal" alt="OrienSpec on LeetCode" height="30" width="40" class="tib-load"></a>
+<a href="https://auth.geeksforgeeks.org/" target="blank"><img align="center" src="./assets/geeksforgeeks.svg?tiboriginal" alt="OrienSpec on GeeksforGeeks" height="30" width="40" class="tib-load"></a>
+ <!-- TODO: add your email, e.g. mailto:you@example.com -->
+ <a href="mailto:"><img align="center" src="./assets/gmail.svg" height="30" width="40" alt="Email OrienSpec" class="tib-load"></a>
 </p>
 <p></p>
 <p align="center">
